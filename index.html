@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant Order Management</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>🍽️ Foodie Palace</h1>
+      <input type="text" id="customerName" placeholder="Enter your name" />
+
+      <h3>Select Items:</h3>
+      <label><input type="checkbox" value="Pizza" /> Pizza (₹200)</label>
+      <label><input type="checkbox" value="Burger" /> Burger (₹150)</label>
+      <label><input type="checkbox" value="Pasta" /> Pasta (₹180)</label>
+      <label><input type="checkbox" value="Sandwich" /> Sandwich (₹120)</label>
+
+      <button id="placeOrderBtn">Place Order</button>
+
+      <div class="result" id="result"></div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
